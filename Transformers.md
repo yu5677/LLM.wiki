@@ -20,3 +20,8 @@ Youtube videos on Transformers:
 - How at the end of each decoder loop it outputs a token: end of decoder in each loop is like a classifier, if there are 10k tokens in the vocabulary, then last component is a classifier of 10k classes, each loop will output a most probable token. Then this token will be added/ appended in the already output sequence, and starts another loop of decoder.
 - Mask on QK matrix is only used in decoder's self attention, to prevent from peaking the future words/ tokens.
 
+3. https://www.youtube.com/watch?v=wjZofJX0v4M
+
+4. https://www.youtube.com/watch?v=XfpMkf4rD6E&t=4s
+
+
